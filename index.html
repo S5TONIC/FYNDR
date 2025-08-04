@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FYNDR - Make/Build/Learn Anything</title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Major+Mono+Display&display=swap');
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Major Mono Display', monospace;
+        }
+
+        body {
+            background: white;
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            padding: 2rem;
+            padding-top: 6rem;
+        }
+
+        .header {
+            font-size: 0.9rem;
+            letter-spacing: 1px;
+            color: white;
+            background-color: black;
+            width: 100%;
+            padding: 1rem 0;
+            text-align: center;
+            position: fixed;
+            top: 0;
+            left: 0;
+            z-index: 10;
+        }
+
+        .logo {
+            font-size: 4rem;
+            font-weight: 700;
+            margin-bottom: 140px;
+            position: relative;
+            letter-spacing: 4px;
+        }
+
+        /* Removed blue line under FYNDR */
+
+        .search-bar {
+            background: #000;
+            color: white;
+            padding: 1rem 2rem;
+            border-radius: 50px;
+            display: flex;
+            align-items: center;
+            gap: 1rem;
+            margin-bottom: 140px;
+            width: 100%;
+            max-width: 400px;
+        }
+
+        .search-text {
+            flex-grow: 1;
+            letter-spacing: 1px;
+            font-size: 1.2rem;
+            text-align: center;
+        }
+
+        .search-icon {
+            width: 26px;
+            height: 26px;
+            border: 2.5px solid white;
+            border-radius: 50%;
+            position: relative;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            transition: all 0.3s ease;
+        }
+
+        .search-icon:hover {
+            transform: scale(1.1);
+            box-shadow: 0 0 5px rgba(255, 255, 255, 0.7);
+        }
+
+        .search-icon::after {
+            content: '';
+            position: absolute;
+            width: 3.5px;
+            height: 12px;
+            background: white;
+            bottom: -8px;
+            right: -8px;
+            transform: rotate(-45deg);
+            border-radius: 2px;
+            transition: all 0.3s ease;
+        }
+
+        .search-icon:hover::after {
+            height: 14px;
+            box-shadow: 0 0 5px rgba(255, 255, 255, 0.7);
+        }
+
+        .tagline {
+            font-size: 2rem;
+            text-align: center;
+            line-height: 1.4;
+            letter-spacing: 1px;
+        }
+
+        .dot {
+            color: #000;
+            display: inline-block;
+            animation: pulse 1.5s infinite alternate;
+        }
+
+        @keyframes pulse {
+            0% {
+                transform: scale(1);
+                opacity: 1;
+            }
+            100% {
+                transform: scale(1.5);
+                opacity: 0.7;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="header">current progress</div>
+    <div class="logo">fyndr</div>
+    <div class="search-bar">
+        <div class="search-text">coming soon</div>
+        <div class="search-icon"></div>
+    </div>
+    <div class="tagline">
+        make/build/learn<br>anything<span class="dot">.</span>
+    </div>
+</body>
+</html>
